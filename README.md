@@ -1,2 +1,2 @@
 # my-first-repo
-Learning GitHub with Devops
+Learning DevOps from Adhoc Tech Company
